@@ -165,7 +165,7 @@ docker compose up --build -d
 - **PostgreSQL 16**: Paper metadata storage (Port 5432)
 - **OpenSearch 2.19**: Search engine with dashboards (Ports 9200, 5601)
 - **Apache Airflow 3.0**: Workflow orchestration (Port 8080)
-- **Ollama**: Local LLM server (Port 11434)
+- **Ollama**: Local LLM server (Port 11435)
 
 ### **📓 Setup Guide**
 
